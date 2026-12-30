@@ -26,7 +26,8 @@
   "105692919293481": "Scripts/animeabilityarena/animeabilityarena.lua",
   "133421668119957": "Scripts/animeabilityarena/animeabilityarena.lua",
   "106921982724621": "Scripts/animeabilityarena/animeabilityarena.lua",
-  "133151378618377": "Scripts/stealanimepack/stealanimepack.lua"
+  "133151378618377": "Scripts/stealanimepack/stealanimepack.lua",
+  "91379343125946": "Scripts/animalrampage/animalrampage.lua"
  },
  "universes": {
   "10773574214": "Scripts/sukuna/sukuna.lua",
@@ -45,7 +46,8 @@
   "10712893823": "Scripts/renpo/renpo.lua",
   "10771959469": "Scripts/calamity/calamity.lua",
   "10399136326": "Scripts/animeabilityarena/animeabilityarena.lua",
-  "10701622575": "Scripts/stealanimepack/stealanimepack.lua"
+  "10701622575": "Scripts/stealanimepack/stealanimepack.lua",
+  "10781131971": "Scripts/animalrampage/animalrampage.lua"
  },
  "titles": {
   "sukuna": "+1 Sukuna Evolution",
@@ -64,6 +66,7 @@
   "renpo": "RENPO",
   "calamity": "Calamity",
   "animeabilityarena": "Anime Ability Arena",
-  "stealanimepack": "Steal an Anime Pack"
+  "stealanimepack": "Steal an Anime Pack",
+  "animalrampage": "+1 Animal Rampage"
  }
 }
