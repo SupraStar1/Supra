@@ -28,7 +28,8 @@
   "106921982724621": "Scripts/animeabilityarena/animeabilityarena.lua",
   "133151378618377": "Scripts/stealanimepack/stealanimepack.lua",
   "91379343125946": "Scripts/animalrampage/animalrampage.lua",
-  "134954408729617": "Scripts/basketballduels/basketballduels.lua"
+  "134954408729617": "Scripts/basketballduels/basketballduels.lua",
+  "103402983218206": "Scripts/chaostanks/chaostanks.lua"
  },
  "universes": {
   "10773574214": "Scripts/sukuna/sukuna.lua",
@@ -49,7 +50,8 @@
   "10399136326": "Scripts/animeabilityarena/animeabilityarena.lua",
   "10701622575": "Scripts/stealanimepack/stealanimepack.lua",
   "10781131971": "Scripts/animalrampage/animalrampage.lua",
-  "10773229738": "Scripts/basketballduels/basketballduels.lua"
+  "10773229738": "Scripts/basketballduels/basketballduels.lua",
+  "10778858352": "Scripts/chaostanks/chaostanks.lua"
  },
  "titles": {
   "sukuna": "+1 Sukuna Evolution",
@@ -70,6 +72,7 @@
   "animeabilityarena": "Anime Ability Arena",
   "stealanimepack": "Steal an Anime Pack",
   "animalrampage": "+1 Animal Rampage",
-  "basketballduels": "Basketball Duels"
+  "basketballduels": "Basketball Duels",
+  "chaostanks": "Chaos Tanks"
  }
 }
